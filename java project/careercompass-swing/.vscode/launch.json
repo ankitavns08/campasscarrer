@@ -1,0 +1,42 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "DatabaseConnection",
+            "request": "launch",
+            "mainClass": "com.careercompass.dao.DatabaseConnection",
+            "projectName": "careercompass-swing"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "CareerCompassAcceptanceTest",
+            "request": "launch",
+            "mainClass": "com.careercompass.CareerCompassAcceptanceTest",
+            "projectName": "careercompass-swing"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.careercompass.Main",
+            "projectName": "careercompass-swing"
+        },
+        {
+            "type": "java",
+            "name": "DatabaseTest",
+            "request": "launch",
+            "mainClass": "com.careercompass.dao.DatabaseTest",
+            "projectName": "careercompass-swing"
+        }
+    ]
+}
